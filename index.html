@@ -78,6 +78,12 @@
   .notes .n { font-family:ui-monospace,Menlo,monospace; font-size:12px; color:var(--mut); display:block; margin-bottom:10px; }
   .notes h3 { font-size:20px; letter-spacing:-0.01em; margin-bottom:4px; }
   .notes .hint { color:var(--mut); font-size:14px; margin-bottom:8px; }
+  .contact { border-top:1px solid var(--line); padding:34px 0 6px; }
+  .contact .n { font-family:ui-monospace,Menlo,monospace; font-size:12px; color:var(--mut); display:block; margin-bottom:10px; }
+  .contact h3 { font-size:20px; letter-spacing:-0.01em; margin-bottom:8px; }
+  .contact p { color:var(--mut); font-size:16px; line-height:1.7; }
+  .contact .links { margin-top:12px; }
+  .contact .links a { margin-right:18px; }
   .note-item { border-bottom:1px solid var(--line); }
   .note-item summary { cursor:pointer; list-style:none; padding:16px 0; }
   .note-item summary::-webkit-details-marker { display:none; }
@@ -136,7 +142,13 @@
     <p class="watch-intro" data-i18n="watch_intro"></p>
     <div id="watch-groups"></div>
   </section>
-  <footer><span><span class="contact-label" data-i18n="contact">Contact:</span><a href="#" id="email-link">Email</a> · <a href="https://www.linkedin.com/in/johntian" target="_blank" rel="noopener">LinkedIn</a></span><span>© 2026 John Tian</span></footer>
+  <section class="contact">
+    <span class="n">08</span>
+    <h3 data-i18n="t8">Contact</h3>
+    <p data-i18n="contact_intro"></p>
+    <p class="links"><a href="#" id="email-link">Email</a><a href="https://www.linkedin.com/in/johntian" target="_blank" rel="noopener">LinkedIn ↗</a></p>
+  </section>
+  <footer><span>© 2026 John Tian</span></footer>
 </div>
 <script src="watch-data.js?v=20261010c"></script>
 <script>
@@ -173,6 +185,8 @@ const I18N = {
     contact:"Contact:", copied:"Copied!", copy_title:"Click to copy email",
     t7:"Watching",
     watch_intro:'Live lists from <a href="https://arr.club" target="_blank" rel="noopener">ARR.Club</a> — synced daily. Click a list to expand.',
+    t8:"Contact",
+    contact_intro:"The fastest way to reach me is email. I'm also on LinkedIn.",
     },
   zh: {
     k:"投资人｜写作者｜创造者", h1a:"在全球投资，", h1b:"在全球创造。",
@@ -206,6 +220,8 @@ const I18N = {
     contact:"联系：", copied:"已复制！", copy_title:"点击复制邮箱",
     t7:"观察",
     watch_intro:'来自 <a href="https://arr.club" target="_blank" rel="noopener">ARR.Club</a> 的实时榜单 — 每天同步。点击展开。',
+    t8:"联系",
+    contact_intro:"最快的联系方式是邮件，LinkedIn 上也常在。",
     }
 };
 const NOTES = [
